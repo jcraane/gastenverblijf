@@ -9,7 +9,7 @@ featured_image: '/images/verblijf/zithoek_1.jpg'
 hero_position: 'center 60%'
 hero_subtitle: 'Rust en comfort aan de rand van de Maashorst'
 hero_buttons:
-  - text: 'Reserveer direct'
+  - text: 'Bekijk beschikbaarheid'
     link: '/reserveren/'
     style: 'primary'
   - text: 'Bekijk het verblijf'

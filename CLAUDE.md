@@ -81,7 +81,7 @@ hugo
 
 ## Analytics & search
 - GoatCounter (cookieless) is loaded from `_partials/analytics.html` only in production builds and only when `params.goatcounter` is set in `hugo.toml`; `count.js` is vendored in `assets/vendor/goatcounter/`
-- Click events: add `data-goatcounter-click="<name>"` (+ `data-goatcounter-referrer` for the source page). Naming: `cta-<menu|hero|banner>-<target>`, `contactformulier-verzenden`; `email-klik` and `uitgaand-<host>` are added automatically by `assets/js/parallax.js`
+- Click events: add `data-goatcounter-click="<name>"` (+ `data-goatcounter-referrer` for the source page). Naming: `cta-<menu|hero|banner|inline>-<target>` (`inline` = shortcode `cta-inline`, a compact button halfway a page), `contactformulier-verzenden`; `email-klik` and `uitgaand-<host>` are added automatically by `assets/js/parallax.js`
 - Bookings themselves happen inside the Bedandbreakfast.nl iframe and can't be tracked here; take booking numbers from the Bedandbreakfast.nl dashboard
 - If analytics changes, keep the privacy statement (`content/privacy.md`) in sync
 

@@ -1,0 +1,8 @@
+{{- /* Compact call-to-action halfway a page; counted as cta-inline-<target> so it can be told apart from the cta-banner at the bottom */ -}}
+{{ $link := .Get "button_link" | default "/reserveren/" }}
+<div class="cta-inline">
+    {{ with .Get "text" }}<p class="cta-inline__text">{{ . }}</p>{{ end }}
+    <a href="{{ $link }}" class="btn btn--primary" data-goatcounter-click="cta-inline-{{ $link | strings.TrimPrefix "/" | strings.TrimSuffix "/" }}" data-goatcounter-referrer="{{ .Page.RelPermalink }}">
+        {{ .Get "button_text" | default "Bekijk beschikbaarheid" }}
+    </a>
+</div>

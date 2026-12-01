@@ -107,6 +107,8 @@ De accommodatie is met veel liefde warm ingericht, waardoor u zich direct thuis 
 
 </div>
 
+{{< cta-inline text="Ziet u zich hier al zitten? Bekijk welke data nog vrij zijn en reserveer direct online." >}}
+
 <div class="room-section room-section--alt">
 
 ## Slaapgedeelte
